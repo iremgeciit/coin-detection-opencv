@@ -14,7 +14,6 @@ Proje kapsamında aşağıdaki görüntü işleme teknikleri uygulanmıştır:
 - Görüntü Segmentasyonu (Image Segmentation)
 - Morfolojik İşlemler (Morphological Operations)
 - Kontur Tespiti (Contour Detection)
-- Nesne Sayımı (Object Counting)
 
 # 🛠️ Kullanılan Teknolojiler
 
