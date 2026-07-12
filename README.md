@@ -102,7 +102,6 @@ Her madeni para;
 
 - Kontur ile belirlenmiştir.
 - Yeşil çerçeve içerisine alınmıştır.
-- Numaralandırılmıştır.
 
 Bulunan toplam kontur sayısı, görüntüdeki toplam madeni para sayısını vermektedir.
 
